@@ -1,0 +1,17 @@
+Writeup file
+Name: Atena Jasim
+
+Features:
+-Each rack contains 7 random letters and words can only be placed on the board
+contigiously to be valid.
+-There are two bonus squares with 2 double word tiles and 2 double letter 
+score tiles from the provided board image.
+-Letters are able to be dragged onto the board only and nowhere else. They go
+back to the rack if they arent placed on the board.
+-Game can be started over which resets the score but keeps the high score.
+-If user is unable to make a word with their letters on the rack, the new letters 
+button lets user get 7 new letters without starting over the game.
+
+Extra Credit:
+-Only words inside of dictionary.txt file are considered valid and can be checked
+with the check word button.

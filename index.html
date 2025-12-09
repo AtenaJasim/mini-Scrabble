@@ -1,0 +1,67 @@
+<!-- 
+Index.html file
+Name: Atena Jasim
+Base page for the mini Scrabble game website
+-->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mini Scrabble</title>
+  <link rel="stylesheet"
+        href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game">
+    <div id="score-info">
+      <span>Word:
+        <span id="currentWord">-</span>
+      </span>
+      <span>Score:
+        <span id="currentScore">0</span>
+      </span>
+      <span>High Score:
+        <span id="highestScore">-</span>
+      </span>
+      <span>Remaining Tiles:
+        <span id="remainingTiles">0</span>
+      </span>
+    </div>
+    <div id="score-divider"></div>
+    <div id="board-container">
+      <div id="board-wrapper">
+        <img id="board-image"
+             src="graphics_data/Scrabble_Board_OneLine.png"
+             alt="Scrabble one-line board" />
+        <div id="board-row">
+        </div>
+      </div>
+    </div>
+    <div id="rules">
+      <p>Create one word with no gap between letters.</p>
+      <p>Words must contain at least 2 letters.</p>
+    </div>
+    <div id="message"></div>
+    <div id="controls">
+      <button id="submitWordBtn">Check Word</button>
+      <button id="dealBtn" disabled>Next Word</button>
+      <button id="startOverBtn">Start Over</button>
+      <button id="newLettersBtn">New Letters</button>
+    </div>
+    <div id="rack-container">
+      <div id="rack-wrapper">
+        <img id="rack-img"
+             src="graphics_data/scrabble-tile-holder-406774_640.png"
+             alt="Tile rack" />
+        <div id="rack">
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
